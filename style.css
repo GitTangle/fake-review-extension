@@ -1,0 +1,46 @@
+.fake-review-box {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+
+  margin: 10px 0 12px 0 !important;
+  padding: 8px 12px !important;
+
+  border-radius: 8px !important;
+  border: 1px solid #d5d9d9 !important;
+
+  background: #f7faf8 !important;
+  color: #1f2937 !important;
+
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+
+  box-shadow: none !important;
+  position: relative !important;
+  z-index: 999999 !important;
+}
+
+.fake-review-box.real {
+  background: #f0fdf4 !important;
+  color: #166534 !important;
+  border-color: #bbf7d0 !important;
+}
+
+.fake-review-box.fake {
+  background: #fef2f2 !important;
+  color: #991b1b !important;
+  border-color: #fecaca !important;
+}
+
+.fake-review-box.error {
+  background: #fffbeb !important;
+  color: #92400e !important;
+  border-color: #fde68a !important;
+}
+
+.fake-review-box.loading {
+  background: #f8fafc !important;
+  color: #475569 !important;
+  border-color: #e2e8f0 !important;
+}
